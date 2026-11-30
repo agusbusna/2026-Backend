@@ -114,7 +114,7 @@ function calcularIva (precio_original: number): ResultIva {
 
 /* console.log(calcularIva(300)) */
 
-function obtenerMails(usuarios:User[]): string[] {
+function obtenerMails(usuarios: User[]): string[] {
     const mailList: string[]= [];
 
     for (const usuario of usuarios) {
